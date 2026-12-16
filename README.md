@@ -268,3 +268,12 @@ We now have a paper you can cite:
 ## ⚖️ License
 
 Apache 2.0 — see the [LICENSE](https://github.com/mem0ai/mem0/blob/main/LICENSE) file for details.
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [mem0ai/mem0](https://github.com/mem0ai/mem0), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: Apache License 2.0 (mantida sem alterações).
+
+**Fonte original:** https://github.com/mem0ai/mem0
